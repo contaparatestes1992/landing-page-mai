@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+/* 1. Celulares (Base): 0px até 767px */
+.beneficios {
+    font-size: 0.7rem;
+    display: flex;
+    flex-direction: row;  /* Empilha os itens (logo em cima, texto embaixo) */
+    align-items: center;     /* Centraliza horizontalmente */
+    justify-content: center; /* Centraliza verticalmente na tela */
+    justify-content: space-around;               /* Cria um espaçamento elegante entre o logo e o título */
+    min-height: 30vh;
+    background-color: #041323;
+    color: aliceblue;
+    /* Garante que ocupe toda a altura da janela
+    /* background: #080707; */
+    /* background: linear-gradient(153deg, rgba(8, 7, 7, 1) 0%, rgb(1, 20, 17) 50%, rgb(6, 135, 185) 100%); */
+    /* padding: 20px; */
+}
+
+.beneficios .ben {
+    padding: 10px;
+}
+
+.beneficios .ben h1 {
+    font-size: 1.2rem;
+    max-width: 250px;
+    font-family: 'Orbitron', 'Space Grotesk', 'Rajdhani', sans-serif;
+    margin-bottom: 0.2rem;
+}
+
+.beneficios .ben p {
+    font-size: 0.6rem;
+    max-width: 250px;
+    font-family: 'Orbitron', 'Space Grotesk', 'Rajdhani', sans-serif;
+}
+
+@media (min-width: 768px) {
+    .beneficios .ben{
+        max-width: 220px;
+    }
+    .beneficios .ben h1{
+        font-size: 1.4rem;
+        padding: 12px, 12px, 0px, 0px;
+    }
+    .beneficios .ben p{
+        font-size: 0.8rem;
+        padding: 12px, 12px, 0px, 0px;
+    }
+}

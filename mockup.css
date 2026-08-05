@@ -1,0 +1,28 @@
+.mockup{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    flex-direction: column;
+    padding: 2rem;
+
+}
+
+.mockup img {
+    max-width: 200px;
+    width: 280px;
+    border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+    .mockup img {
+    max-width: 300px;
+}
+}
+
+@media (min-width: 1024px) {
+    .mockup img {
+    max-width: 380px;
+}
+}

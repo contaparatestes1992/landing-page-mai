@@ -1,0 +1,105 @@
+.container-grid {
+    display: flex;
+    margin: 0 auto;
+    gap: 1px;
+    max-width: 1200px;
+    align-items: center;
+    background-color: azure;
+    flex-direction: column;
+    padding: 1rem 0;
+}
+
+.container-grid .demo {
+    background-color: rgb(1, 27, 26);
+    color: rgb(227, 227, 230);
+    max-width: 200px;
+    flex: 1;
+    border-radius: 12px;
+    padding: 0.5rem;
+    background: linear-gradient(135deg, #1f1b2c 0%, #0b141a 100%);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container-grid .demo > :first-child {
+    text-align: center;
+}
+
+.container-grid .demo h2{
+    font-size: 1.4rem;
+}
+
+.container-grid .demo ul li {
+list-style: none;
+font-size: 0.8rem;
+}
+
+.container-grid .call_me{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.container-grid .call_me img {
+    margin-right: 0.5rem;
+}
+
+/* Cria a animação de pulso */
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05); /* Cresce 5% de forma suave */
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.call_me {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(135deg, rgba(31, 27, 44, 0.8) 0%, rgba(11, 20, 26, 0.9) 100%);
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(37, 211, 102, 0.3); /* Borda verde sutil do WhatsApp */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), 0 0 15px rgba(37, 211, 102, 0.15); /* Brilho difuso verde */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: pulsar 2s infinite ease-in-out;
+}
+
+/* Efeito ao passar o mouse */
+.call_me:hover {
+    border-color: rgba(37, 211, 102, 0.8);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 0 25px rgba(37, 211, 102, 0.35);
+    transform: translateY(-2px);
+}
+
+.call_me img {
+    width: 32px;
+    height: 32px;
+}
+
+.call_me h3 {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .mockup .demo {
+    max-width: 200px;
+}
+}
+
+@media (min-width: 1024px) {
+    .mockup img {
+    max-width: 380px;
+}
+    .container-grid {
+        flex-direction: row;
+    }
+}

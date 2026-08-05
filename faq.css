@@ -1,0 +1,33 @@
+.container-faq {
+    display: flex;
+    flex-direction: column; /* Empilha o título e os itens verticalmente */
+    align-items: center;    /* Centraliza o conteúdo na tela */
+    padding: 20px 20px;
+    background-color: #0b141a; /* Mantém a identidade visual escura */
+    color: #e3e3e6;
+}
+
+.container-faq h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.container-faq h3 {
+    font-size: 1.1rem;
+    max-width: 140px;
+    margin-bottom: 0.5rem;
+}
+
+.container-faq p {
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+    max-width: 200px;
+}
+
+.faq-grid {
+    display: flex;
+    flex-wrap: wrap;        /* Se precisar colocar os cards lado a lado, quebra para a linha de baixo se faltar espaço */
+    gap: 20px;              /* Espaçamento elegante entre os cards */
+    max-width: 900px;
+    width: 100%;
+}

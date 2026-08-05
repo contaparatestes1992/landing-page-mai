@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.logo{
+    max-width: 200px;
+    border-radius: 50%;
+}
+
+.title{
+    max-width: 300px;
+    justify-content: center;
+    color: #FFF;
+    font-family: 'Orbitron', 'Space Grotesk', 'Rajdhani', sans-serif;
+}
+
+.paragrafo {
+    font-family: 'Orbitron', 'Space Grotesk', 'Rajdhani', sans-serif;
+}
+
+
+/* 1. Celulares (Base): 0px até 767px */
+.hero {
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;  /* Empilha os itens (logo em cima, texto embaixo) */
+    align-items: center;     /* Centraliza horizontalmente */
+    justify-content: center; /* Centraliza verticalmente na tela */
+    gap: 15px;               /* Cria um espaçamento elegante entre o logo e o título */
+    min-height: 100vh;       /* Garante que ocupe toda a altura da janela */
+    background: #080707;
+    background: linear-gradient(153deg, rgba(8, 7, 7, 1) 0%, rgb(1, 20, 17) 50%, rgb(6, 135, 185) 100%);
+    padding: 20px;
+    text-align: center;
+}
+
+.paragrafo {
+    color: white;
+    font-size: 0.8rem;
+    max-width: 380px;
+    justify-content: center;
+    /* padding: 1rem; */
+}
+
+/* 2. Tablets em diante: a partir de 768px */
+@media (min-width: 768px) {
+    .hero {
+        font-size: 1.1rem;
+    }
+    .title {
+    font-size: 2rem;
+    max-width: 280px;    
+    }
+
+    .paragrafo {
+        font-size: 1rem;
+        max-width: 550px;
+    }
+}
+
+/* 3. Notebooks/Desktops em diante: a partir de 1024px */
+@media (min-width: 1024px) {
+    .hero {
+        font-size: 1.5rem;    
+    }
+    .title {
+    font-size: 2.2rem;
+    max-width: 500px; 
+    }
+
+    .paragrafo {
+        font-size: 1.2  rem;
+        max-width: 500px;
+    }
+}
+
+@keyframes piscar {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.2; /* Fica mais transparente no meio da animação */
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.button {
+    background-color: rgb(225, 226, 225);
+    color: #000;
+    padding: 10px;
+    animation: piscar 1s infinite; /* 1s é a velocidade do ciclo e infinite repete para sempre */
+    border-radius: 12px;
+}
+
+.hero .button span {
+    background: linear-gradient(90deg, #00b4d8 0%, #9333ea 100%);
+    -webkit-background-clip: text;
+    background-clip: text;                  /* Adicione esta linha */
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
